@@ -1,0 +1,93 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f3f3f3;
+  color: #111;
+}
+
+.app {
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+}
+
+.hud {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.hud p {
+  margin: 0;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  grid-template-rows: repeat(20, 1fr);
+  width: min(90vw, 28rem);
+  aspect-ratio: 1 / 1;
+  background: #fff;
+  border: 1px solid #222;
+}
+
+.cell {
+  border: 1px solid #e7e7e7;
+}
+
+.cell.snake {
+  background: #1f7a1f;
+}
+
+.cell.food {
+  background: #c62828;
+}
+
+.controls {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: min(90vw, 28rem);
+}
+
+.controls-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+button {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #222;
+  background: #fff;
+  color: #111;
+  cursor: pointer;
+}
+
+#restart,
+#pause {
+  margin-top: 0.75rem;
+  margin-right: 0.5rem;
+}
+
+.hint {
+  margin-top: 0.5rem;
+  color: #444;
+}
+
+@media (min-width: 720px) {
+  .controls {
+    width: 20rem;
+  }
+}
